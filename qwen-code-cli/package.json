@@ -1,0 +1,59 @@
+{
+  "name": "qwen-code-cli",
+  "version": "1.0.0",
+  "description": "Qwen Code CLI - Configuration for Claude SEO integration with Qwen model support",
+  "main": "index.js",
+  "type": "commonjs",
+  "bin": {
+    "qwen-code": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "lint": "eslint . --ext .js,.json",
+    "format": "prettier --write \"**/*.{js,json,md}\"",
+    "test": "jest"
+  },
+  "keywords": [
+    "qwen",
+    "cli",
+    "seo",
+    "claude-seo",
+    "code-analysis",
+    "ai-tools"
+  ],
+  "author": {
+    "name": "Daniel Agrici",
+    "email": "agricidaniel@gmail.com",
+    "url": "https://github.com/AgriciDaniel"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AgriciDaniel/claude-seo",
+    "directory": "qwen-code-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/AgriciDaniel/claude-seo/issues"
+  },
+  "homepage": "https://github.com/AgriciDaniel/claude-seo#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "engineStrict": true,
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "dependencies": {},
+  "devDependencies": {},
+  "peerDependencies": {},
+  "optionalDependencies": {},
+  "config": {
+    "defaultModel": "qwen-plus",
+    "apiEndpoint": "https://dashscope.aliyuncs.com/api/v1",
+    "timeout": 30000,
+    "maxRetries": 3
+  }
+}

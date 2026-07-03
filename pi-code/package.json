@@ -1,0 +1,56 @@
+{
+  "name": "pi-code",
+  "version": "1.0.0",
+  "description": "Pi Code - Configuration for Claude SEO integration with Pi model support",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "lint": "eslint . --ext .js,.json",
+    "format": "prettier --write \"**/*.{js,json,md}\"",
+    "test": "jest"
+  },
+  "keywords": [
+    "pi",
+    "code",
+    "seo",
+    "claude-seo",
+    "analysis",
+    "ai-tools"
+  ],
+  "author": {
+    "name": "Daniel Agrici",
+    "email": "agricidaniel@gmail.com",
+    "url": "https://github.com/AgriciDaniel"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AgriciDaniel/claude-seo",
+    "directory": "pi-code"
+  },
+  "bugs": {
+    "url": "https://github.com/AgriciDaniel/claude-seo/issues"
+  },
+  "homepage": "https://github.com/AgriciDaniel/claude-seo#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "engineStrict": true,
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "dependencies": {},
+  "devDependencies": {},
+  "peerDependencies": {},
+  "optionalDependencies": {},
+  "config": {
+    "defaultModel": "pi-3",
+    "apiEndpoint": "https://api.pi.ai/v1",
+    "timeout": 30000,
+    "maxRetries": 3
+  }
+}

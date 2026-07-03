@@ -1,0 +1,31 @@
+{
+  "name": "claude-seo",
+  "version": "2.2.0",
+  "description": "Comprehensive SEO analysis skill for Claude Code",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "seo",
+    "claude-code",
+    "ai-tools",
+    "schema-markup",
+    "e-e-a-t",
+    "geo"
+  ],
+  "author": {
+    "name": "Daniel Agrici",
+    "email": "agricidaniel@gmail.com",
+    "url": "https://github.com/AgriciDaniel"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AgriciDaniel/claude-seo"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
